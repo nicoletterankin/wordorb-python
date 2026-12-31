@@ -4,14 +4,14 @@
 
 162,000+ words across 47 languages. Daily lessons, quizzes, knowledge graphs, and multilingual enrichment — all from one API.
 
-[![PyPI version](https://img.shields.io/pypi/v/wordorb)](https://pypi.org/project/wordorb/)
-[![Python](https://img.shields.io/pypi/pyversions/wordorb)](https://pypi.org/project/wordorb/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 ## Install
 
+We have not published this package on PyPI. If you find a package named `wordorb` there, it is not from us. Install it from this repository:
+
 ```bash
-pip install wordorb
+pip install git+https://github.com/nicoletterankin/wordorb-python.git
 ```
 
 ## Quickstart
